@@ -245,6 +245,28 @@ header h1 {
     color: var(--text-secondary);
 }
 
+/* Source link styles */
+.source-link {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: all 0.2s ease;
+    border-bottom: 1px solid transparent;
+}
+
+.source-link:hover {
+    color: var(--primary-hover);
+    border-bottom: 1px solid var(--primary-hover);
+}
+
+.source-link:focus {
+    outline: none;
+    text-decoration: underline;
+}
+
+.source-text {
+    color: var(--text-secondary);
+}
+
 /* Markdown formatting styles */
 .message-content h1,
 .message-content h2,
